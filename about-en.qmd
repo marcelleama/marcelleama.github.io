@@ -7,11 +7,11 @@ lang: en
 ::: {.page .bio}
 # About
 
-My academic and professional trajectory lies at the intersection of law, political science, and public policy. I hold master&#39;s degrees in Law and Economics and Political Science. I am completing my PhD in Political Science at the Federal University of Pernambuco (UFPE), Brazil. My academic training includes periods at the University of Hamburg, the University of Haifa, and Cornell University.
+My academic and professional work lies at the intersection of law, political science, and public policy. I hold master’s degrees in Law and Economics and in Political Science and am completing my PhD in Political Science at the Federal University of Pernambuco (UFPE). My academic training has included periods of study at the University of Hamburg, the University of Haifa, and Cornell University.
 
-My research focuses on institutions, judicial behavior, and decision-making. I am particularly interested in understanding how individual and institutional factors shape the decisions of public actors. Methodologically, my work emphasizes experimental research and research methods applied to the study of political and legal institutions.
+My research focuses on institutions, judicial behavior, and decision-making. I am particularly interested in understanding how individual and institutional factors shape the decisions of public actors. Methodologically, my work emphasizes experimental research and the application of empirical methods to the study of political and legal institutions.
 
-Alongside my academic activities, I work in applied research, public policy evaluation, and institutional development. My professional experience in public administration and consulting also informs my research and teaching. I am interested in applying methodological rigor to practical problems and contributing to the production of evidence that supports public decision-making.
+Alongside my academic work, I engage in applied research, public policy analysis, and institutional development. My professional experience in public administration and consulting also informs my research and teaching. I aim to apply rigorous methods to the study of practical problems and to contribute to the evidence base for public decision-making.
 :::
 
 ::: {.portrait .photo-about}

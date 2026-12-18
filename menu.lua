@@ -13,5 +13,10 @@ function Pandoc(doc)
     (en and '' or ' aria-current="true"') .. '>PT</a> / <a lang="en" href="' .. key .. '-en.html"' ..
     (en and ' aria-current="true"' or '') .. '>EN</a></div></nav>'
   doc.blocks:insert(1,pandoc.RawBlock("html", html))
+  local label = en and "Photoshoot credits" or "Créditos do ensaio fotográfico"
+  local credits = '<footer class="photo-credits"><span>' .. label .. '</span>'
+    .. ' <a href="https://www.instagram.com/impar.fotografiacorporativa/">@impar.fotografiacorporativa</a>'
+    .. ' <a href="https://www.instagram.com/casalume_piedade/">@casalume_piedade</a></footer>'
+  doc.blocks:insert(pandoc.RawBlock("html", credits))
   return doc
 end
