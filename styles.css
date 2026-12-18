@@ -129,3 +129,16 @@ h2 a:after {content:"→"; color:var(--terracota); font:400 24px "Source Sans 3"
 .cv-list small {color:var(--oliva)}
 .cv-download {display:inline-grid; place-items:center; width:40px; height:40px}
 .cv-download:hover {color:var(--grafite)}
+
+.photo-credits {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.25rem 1rem;
+  padding:0 0 1.75rem;
+  color:color-mix(in srgb, var(--grafite) 70%, var(--marfim));
+  font-size:14px;
+}
+.photo-credits a {color:inherit; overflow-wrap:anywhere}
+@media(max-width:600px){
+  .photo-credits {flex-direction:column; align-items:flex-start}
+}
