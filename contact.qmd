@@ -1,0 +1,12 @@
+---
+pagetitle: "Contato"
+lang: pt-BR
+---
+
+::: {.page .contact}
+# Contato
+
+**Marcelle Amaral**
+
+{{< include _contacts.qmd >}}
+:::

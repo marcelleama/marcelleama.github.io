@@ -1,0 +1,42 @@
+---
+pagetitle: "Home"
+lang: en
+---
+
+::: {.hero}
+::: {.intro}
+# Marcelle Amaral
+
+::: {.subtitle}
+Law, Political Science & Public Policy
+:::
+
+Empirical research, institutional analysis and applied research methods.
+:::
+
+::: {.portrait .photo-index}
+![](images/IMG_0652.jpg){fig-alt="Marcelle Amaral"}
+:::
+:::
+
+::: {.areas}
+
+::: {.area}
+## [Research](research-en.qmd)
+
+Projects and publications
+:::
+
+::: {.area}
+## [Consulting](consulting-en.qmd)
+
+Areas of practice
+:::
+
+::: {.area}
+## [Teaching](teaching-en.qmd)
+
+Courses and materials
+:::
+
+:::

@@ -1,0 +1,44 @@
+---
+pagetitle: "Teaching"
+lang: en
+---
+
+::: {.page .teaching}
+# Teaching
+
+My teaching focuses on research methods, public policy, and the empirical study of political and legal institutions.
+
+## Courses and Academic Supervision
+
+**Joaquim Nabuco Foundation (FUNDAJ)** [2027]{.period}
+
+- Measurement and Public Ethics.
+- Postgraduate specialization in Social Data Science. Upcoming teaching assignment.
+
+**Federal University of Goiás (UFG)** [2026–present]{.period}
+
+- Public Policy.
+- Supervision of final research projects in the postgraduate specialization program in Agribusiness 4.0: Public Policy, Sustainability, and Technological Innovation.
+
+## Short Courses, Guest Lectures and Workshops
+
+**Gauss Analítica** [2027]{.period}
+
+- [Introduction to Experimental Research](https://gaussanalitica.com.br/cursos/introducao-logica-experimental/?utm_source=chatgpt.com).
+
+**Federal University of Pernambuco (UFPE)** [2026]{.period}
+
+- Empirical Approaches to Constitutional Law.
+
+**Federal University of Paraíba (UFPB)** [2026]{.period}
+
+- Literature Reviews and Google Scholar Search Tools.
+
+**Federal University of Pernambuco (UFPE)** [2023]{.period}
+
+- The Judiciary and Behavioral Theories.
+
+**PET-GOV — UFPE/FACEPE** [2022]{.period}
+
+- Training public officials in public policy planning, implementation, and evaluation.
+:::

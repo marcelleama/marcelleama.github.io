@@ -1,0 +1,42 @@
+---
+pagetitle: "Início"
+lang: pt-BR
+---
+
+::: {.hero}
+::: {.intro}
+# Marcelle Amaral
+
+::: {.subtitle}
+Direito, Ciência Política e Políticas Públicas
+:::
+
+Pesquisa empírica, análise institucional e métodos de pesquisa aplicados.
+:::
+
+::: {.portrait .photo-index}
+![](images/IMG_0652.jpg){fig-alt="Marcelle Amaral"}
+:::
+:::
+
+::: {.areas}
+
+::: {.area}
+## [Pesquisa](research.qmd)
+
+Projetos e publicações
+:::
+
+::: {.area}
+## [Consultoria](consulting.qmd)
+
+Áreas de atuação
+:::
+
+::: {.area}
+## [Ensino](teaching.qmd)
+
+Disciplinas e materiais
+:::
+
+:::

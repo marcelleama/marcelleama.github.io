@@ -1,0 +1,39 @@
+---
+pagetitle: "Consulting"
+lang: en
+---
+
+:::: {.hero}
+::: {.page .consulting}
+# Consulting
+
+My consulting work combines applied research, data analysis, and expertise in political and legal institutions, with a focus on producing evidence and developing solutions to practical problems.
+
+## Areas of Expertise
+
+- Applied research and data analysis.
+- Indicator development and validation.
+- Regulatory and institutional analysis.
+- Public policy evaluation.
+- Governance and strategic planning.
+- Capacity building for teams and public officials.
+
+## Selected Projects
+
+**SEBRAE**\
+Regulatory analysis and institutional strengthening of the agribusiness sector in Pernambuco.
+
+**DEMA**\
+Implementation and validation of vocational assessment instruments and data analysis.
+
+**Municipality of Sertânia**\
+Strategic planning, governance, and public management.
+
+**Pernambuco State Court of Accounts (TCE-PE)**\
+Validation of educational indicators and technical support for performance auditing.
+:::
+
+::: {.portrait .photo-consulting}
+![](images/IMG_0648.jpg){fig-alt="Marcelle Amaral"}
+:::
+::::

@@ -1,0 +1,10 @@
+.quarto/
+_site/
+.DS_Store
+.env*
+*.pem
+*.key
+.Rproj.user/
+.Rhistory
+.RData
+_publish.yml

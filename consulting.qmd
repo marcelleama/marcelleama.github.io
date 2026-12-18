@@ -1,0 +1,39 @@
+---
+pagetitle: "Consultoria"
+lang: pt-BR
+---
+
+:::: {.hero}
+::: {.page .consulting}
+# Consultoria
+
+Minha atuação em consultoria combina pesquisa aplicada, análise de dados e conhecimento das instituições políticas e jurídicas, com foco na produção de evidências e no desenvolvimento de soluções para problemas concretos.
+
+## Áreas de atuação
+
+- Pesquisa aplicada e análise de dados.
+- Construção e validação de indicadores.
+- Análise regulatória e institucional.
+- Avaliação de políticas públicas.
+- Governança e planejamento estratégico.
+- Capacitação de equipes e agentes públicos.
+
+## Projetos selecionados
+
+**SEBRAE**\
+Análise regulatória e fortalecimento institucional da agroindústria pernambucana.
+
+**DEMA**\
+Implementação e validação de instrumentos de avaliação vocacional e análise de dados.
+
+**Prefeitura de Sertânia**\
+Planejamento estratégico, governança e gestão pública.
+
+**Tribunal de Contas do Estado de Pernambuco (TCE-PE)**\
+Validação de indicadores educacionais e suporte técnico à auditoria operacional.
+:::
+
+::: {.portrait .photo-consulting}
+![](images/IMG_0648.jpg){fig-alt="Marcelle Amaral"}
+:::
+::::

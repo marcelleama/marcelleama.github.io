@@ -1,0 +1,44 @@
+---
+pagetitle: "Ensino"
+lang: pt-BR
+---
+
+::: {.page .teaching}
+# Ensino
+
+Minha atuação no ensino concentra-se em métodos de pesquisa, políticas públicas e análise empírica das instituições políticas e jurídicas.
+
+## Disciplinas e orientações
+
+**Fundação Joaquim Nabuco (FUNDAJ)** [2027]{.period}
+
+- Mensuração e Ética Pública.
+- Especialização em Ciências Sociais de Dados. Docência prevista.
+
+**Universidade Federal de Goiás (UFG)** [2026–presente]{.period}
+
+- Políticas Públicas.
+- Orientação de trabalhos de conclusão de curso na especialização em Agronegócio 4.0: Políticas Públicas, Sustentabilidade e Inovações Tecnológicas.
+
+## Cursos, palestras e oficinas
+
+**Gauss Analítica** [2027]{.period}
+
+- [Introdução à Lógica Experimental](https://gaussanalitica.com.br/cursos/introducao-logica-experimental/?utm_source=chatgpt.com).
+
+**Universidade Federal de Pernambuco (UFPE)** [2026]{.period}
+
+- Recortes Empíricos em Direito Constitucional.
+
+**Universidade Federal da Paraíba (UFPB)** [2026]{.period}
+
+- Revisão de literatura e ferramentas de busca no Google Scholar.
+
+**Universidade Federal de Pernambuco (UFPE)** [2023]{.period}
+
+- Poder Judiciário e teorias comportamentais.
+
+**PET-GOV — UFPE/FACEPE** [2022]{.period}
+
+- Capacitação de agentes públicos em planejamento, implementação e avaliação de políticas públicas.
+:::

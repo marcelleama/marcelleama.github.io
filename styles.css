@@ -1,0 +1,131 @@
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/Lora-500.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/SourceSans3-400.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/SourceSans3-600.ttf) format('truetype');
+}
+:root {
+  --marfim:#F7F4EF;
+  --areia:#B9AA96;
+  --terracota:#96583F;
+  --oliva:#626B53;
+  --grafite:#262626;
+  --titulo:500 1em/1.15 Lora, Georgia, serif;
+  --margem:clamp(22px,7vw,108px);
+}
+* {box-sizing:border-box}
+body {margin:0 auto; width:min(1140px,100% - 2 * var(--margem)); background:var(--marfim); color:var(--grafite); font:400 18px/1.55 "Source Sans 3",sans-serif}
+a,strong {font-weight:600}
+a {color:var(--oliva); text-decoration:none}
+a:hover,a[aria-current] {color:var(--terracota); text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1px}
+a:focus-visible {outline:2px solid var(--terracota); outline-offset:4px}
+nav,.links,.languages {display:flex; align-items:center; flex-wrap:wrap}
+nav {justify-content:space-between; gap:18px; padding:30px 0; border-bottom:1px solid var(--areia); font-size:16px}
+.links {gap:10px clamp(16px,2.6vw,42px)}
+.languages {gap:9px; color:var(--areia); font-size:15px}
+.languages [aria-current] {text-decoration:none; color:var(--grafite)}
+.hero {display:grid; grid-template-columns: 1fr 33%; align-items:center; gap:8%; margin:clamp(50px,6vw,90px) 0}
+h1,h2 {font:var(--titulo); margin:0}
+h1 {font-size:clamp(54px,7.6vw,110px); letter-spacing:-.045em}
+p {margin:0}
+.intro>p {max-width:42ch; font-size:clamp(18px,1.5vw,21px)}
+.subtitle {margin-top:14px; font-size:clamp(22px,2.2vw,32px); line-height:1.3}
+.subtitle:after,.page h1:after {content:""; display:block; width:62px; height:3px; background:var(--terracota); margin:28px 0}
+.hero > .page {margin:0}
+.portrait {min-width:0}
+.portrait img {display:block; width:100%; height:auto}
+@media (min-width:801px) { .hero:has(> .photo-index) {grid-template-columns:1fr 38%; gap:3%} }
+.photo-index img {aspect-ratio:4/5; object-fit:cover; object-position:50% 60%}
+.photo-about img {width:79%; max-width:180px; margin-inline:auto}
+.areas {border-top:1px solid var(--areia); display:grid; grid-template-columns:repeat(3,1fr); gap:5%; padding:38px 0 70px}
+h2 {font-size:clamp(25px,2.4vw,36px); margin-bottom:10px}
+h2 a {font:inherit; display:flex; align-items:center; justify-content:space-between}
+h2 a:after {content:"→"; color:var(--terracota); font:400 24px "Source Sans 3",sans-serif}
+/* Páginas internas, com ou sem fotografia */
+.page, .hero:has(> .page) {margin:clamp(36px,4vw,60px) 0}
+.page h1 {font-size:clamp(31.5px,4.5vw,60px)}
+.page h1:after {margin:18px 0}
+.hero:has(> .page) {grid-template-columns:1fr 29%; align-items:start}
+.hero > .page {padding-top:8px}
+@media(max-width:800px){
+ nav {padding:20px 0; align-items:flex-start; flex-wrap:nowrap; font-size:15px}
+ .links {gap:9px 17px}
+ .languages {flex-shrink:0; gap:6px}
+ .hero,.areas {grid-template-columns:1fr; gap:32px}
+ .hero {margin:42px 0}
+ .portrait {width:min(80%,340px); justify-self:end}
+ .page, .hero:has(> .page) {margin:28px 0}
+ .hero:has(> .page) {grid-template-columns:1fr; gap:24px}
+ .hero > .page {margin:0; padding-top:0}
+ .page + .portrait {width:min(71%,300px)}
+ .areas {gap:0; padding:0 0 36px}
+ .area {padding:22px 0}
+ .area+.area {border-top:1px solid var(--areia)}
+}
+.intro h1 {font-size:clamp(46px,5.35vw,76px); text-wrap:balance}
+
+.bio > p + p {margin-top:1em}
+.links a {white-space:nowrap}
+
+/* Pesquisa / Research */
+:is(.research, .consulting, .teaching) h2 {margin:1.35em 0 .65em}
+.research h1 + h2 {margin-top:1em}
+:is(.research, .consulting, .teaching) ul {padding-left:1.1em; margin:0}
+:is(.research, .consulting, .teaching) li::marker {color:var(--terracota)}
+:is(.research, .consulting, .teaching) li + li {margin-top:.25em}
+.research p:has(> .year) {position:relative; padding-left:3.6em; margin-bottom:1.35em}
+.research .year {position:absolute; left:0; top:.12em; color:var(--terracota); font-size:.89em; font-weight:600; font-variant-numeric:tabular-nums}
+.research .doctoral + p ~ p {margin-top:.8em}
+.research a {text-decoration:underline; text-underline-offset:3px}
+@media(max-width:600px){
+ .research p:has(> .year) {padding-left:0}
+ .research .year {position:static; display:block; margin-bottom:.25em}
+}
+
+.consulting p + p {margin-top:1em}
+
+/* Ensino / Teaching */
+.teaching {max-width:76ch}
+.teaching ul + p {margin-top:1.25em}
+.teaching p + ul {margin-top:.3em}
+.teaching .period {white-space:nowrap; color:var(--terracota); font-size:.9em; font-weight:600}
+.teaching .period::before {content:"|"; margin:0 .5em 0 .25em; color:var(--areia)}
+.teaching a {text-decoration:underline; text-underline-offset:3px}
+
+/* Na mídia / Media */
+.page.media {max-width:76ch}
+.media h2 {font:600 1em/1.5 "Source Sans 3",sans-serif; color:var(--terracota); margin:2em 0 .8em}
+.media h1 + h2 {margin-top:1.4em}
+.media p + p {margin-top:1.15em}
+.media .date {white-space:nowrap; font-size:.94em}
+.media .date::before {content:"|"; color:var(--areia); margin:0 .45em 0 .2em}
+.media a {text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+
+/* Contato / Contact */
+.contact > p {font-size:1.2em}
+.contact-list {list-style:none; padding:0; margin:1em 0}
+.contact-list a {display:inline-flex; align-items:center; gap:.75em; min-height:2.35em; overflow-wrap:anywhere}
+.contact-list svg {flex:none; width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round}
+
+/* CV */
+.cv-list {list-style:none; margin:1.4em 0; padding:0}
+.cv-list li {display:flex; flex-wrap:wrap; align-items:center; gap:0 .55em; min-height:2.75em}
+.cv-list a {color:var(--terracota)}
+.cv-list small {color:var(--oliva)}
+.cv-download {display:inline-grid; place-items:center; width:40px; height:40px}
+.cv-download:hover {color:var(--grafite)}

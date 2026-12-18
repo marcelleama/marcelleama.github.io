@@ -1,0 +1,46 @@
+---
+pagetitle: "Media"
+lang: en
+---
+
+::: {.page .media}
+# Media
+
+## 2026
+
+**CBN Recife** [October 25]{.date}\
+Interview with Toni Ribeiro during coverage of the second round of the 2026 elections.
+
+**G1 Pernambuco** [September 18]{.date}\
+[Como construção de creches, responsabilidade municipal, ganhou protagonismo na disputa pelo governo de Pernambuco](https://g1.globo.com/pe/pernambuco/eleicoes/2026/noticia/2026/09/18/como-construcao-de-creches-responsabilidade-municipal-ganhou-protagonismo-na-disputa-pelo-governo-de-pernambuco.ghtml?utm_source=chatgpt.com).
+
+**TV Globo Pernambuco — Descomplica Aí**\
+[Appearance on the Descomplica Aí segment](https://globoplay.globo.com/v/15168899/?utm_source=chatgpt.com).
+
+## 2024
+
+**TV Pernambuco**\
+[Interview about the runoff in the municipal elections](https://www.youtube.com/watch?v=68JJAceljPg&utm_source=chatgpt.com).
+
+**Jornal do Commercio**\
+Opinion piece: [O Judiciário e os dados. Precisamos de Ciência Política](https://impresso.jc.ne10.uol.com.br/edicao.php?link=https:%2F%2Fonline.fliphtml5.com%2Flsait%2Fgnla%2F&utm_source=chatgpt.com).
+
+## 2022
+
+**Opinião Pernambuco**\
+Interviews about the presidential election. [Interview 1](https://www.youtube.com/watch?v=bsY3rK54LZg&utm_source=chatgpt.com) · [Interview 2](https://www.youtube.com/watch?v=WTCUF51pCRA&utm_source=chatgpt.com).
+
+**CBN Recife**\
+Interviews about the [presidential election](https://soundcloud.com/cbnrecife-com/conversadas15h-eleicoes-2023?utm_source=chatgpt.com) and the [proposed constitutional amendment on the presidential transition (PEC da Transição)](https://soundcloud.com/cbnrecife-com/marcelle-amaral-pec-da-transicao-sera-votada-hoje-na-camara?utm_source=chatgpt.com).
+
+**ALACIP Joven**\
+Discussion of the presidential election in Brazil.
+
+**Agenda Pública — El País**\
+Opinion piece: [¿Repetirá Lula la hazaña de FHC?](https://agendapublica.elpais.com/noticia/17740/repetira-lula-hazana-fhc?utm_source=chatgpt.com).
+
+## 2021
+
+**TV Nova Nordeste**\
+[Appearance on Debate na Nova](https://www.facebook.com/tvnovanordeste/videos/247206358976612/?utm_source=chatgpt.com).
+:::

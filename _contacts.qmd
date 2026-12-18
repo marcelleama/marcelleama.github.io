@@ -1,0 +1,11 @@
+```{=html}
+<ul class="contact-list">
+<li><a href="mailto:marcelle.amaral.br@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2z M2 5l10 8L22 5"/></svg><span>marcelle.amaral.br@gmail.com</span></a></li>
+<li><a href="https://www.linkedin.com/in/marcelle-amaral-4b8924130/?utm_source=chatgpt.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h3v12H3z M3 4.5a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0 M10 21V9h3v2c3-4 8-2 8 3v7h-3v-7c0-3-5-3-5 1v6z"/></svg><span>LinkedIn</span></a></li>
+<li><a href="https://x.com/CelleAmaralLima?utm_source=chatgpt.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h5l13 18h-5z M21 3l-7.7 8.5 M3 21l7.7-8.5"/></svg><span>X — @CelleAmaralLima</span></a></li>
+<li><a href="https://www.instagram.com/cellealima/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5z M8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0 M17 7h.4"/></svg><span>Instagram — @cellealima</span></a></li>
+<li><a href="http://lattes.cnpq.br/0942015667207690?utm_source=chatgpt.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5z M14 2v5h5 M8 11h8 M8 15h8 M8 19h5"/></svg><span>Lattes</span></a></li>
+<li><a href="https://orcid.org/0000-0002-1221-5995?utm_source=chatgpt.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0 M8 11v6 M8 7.5v.1 M11 8h2a4.5 4.5 0 0 1 0 9h-2z"/></svg><span>ORCID</span></a></li>
+<li><a href="https://osf.io/bwvme/overview?utm_source=chatgpt.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5a3 3 0 1 0 6 0 3 3 0 1 0-6 0 M2 18a3 3 0 1 0 6 0 3 3 0 1 0-6 0 M16 18a3 3 0 1 0 6 0 3 3 0 1 0-6 0 M6 15l5-7 M13 8l5 7 M8 18h8"/></svg><span>Open Science Framework</span></a></li>
+</ul>
+```

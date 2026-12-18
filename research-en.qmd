@@ -1,0 +1,41 @@
+---
+pagetitle: "Research"
+lang: en
+---
+
+:::: {.hero}
+::: {.page .research}
+# Research
+
+## Research Interests
+
+- Political and legal institutions
+- Judicial behavior and decision-making
+- Law and behavioral sciences
+- Research methods and experimental design
+
+## Publications {.publications}
+
+[2026]{.year} Amaral, Marcelle; Borba, Lucas; Lessa, Eduarda; Lira, Vanessa; Pavão, Nara. **Do Conspiracy Theories Undermine Support for Democracy?** *Political Behavior*. [DOI](https://doi.org/10.1007/s11109-026-10130-1?utm_source=chatgpt.com)
+
+[2025]{.year} Pavão, Nara; Amaral, Marcelle. **Balanço das eleições 2022.** Editing of a thematic issue and authorship of its introduction. *Revista Agenda Política*, v. 12, n. 2, p. 5–8. [DOI](https://doi.org/10.14244/agenda.2024.2.0?utm_source=chatgpt.com)
+
+[2024]{.year} Figueiredo, Dalson; Medeiros, Hugo; Carvalho, Ernani; Amaral, Marcelle; Soares, Maria do Carmo. **O que é polarização ideológica? E como podemos prever eleições a partir dela.** Blog Gestão, Política & Sociedade, FGV. [Publication](https://periodicos.fgv.br/cgpc/announcement/view/345?utm_source=chatgpt.com) · [GitHub](https://hugoavmedeiros.github.io/eleicoes_/?utm_source=chatgpt.com)
+
+[2023]{.year} Carvalho, Ernani; Paz, Anderson; Amaral, Marcelle. **Como as instituições importam para a proteção penal das elites políticas brasileiras.** *Revista Estudos Institucionais*, v. 9, n. 1. [Publication](https://www.estudosinstitucionais.com/REI/issue/view/20?utm_source=chatgpt.com)
+
+[2022]{.year} Amaral, Marcelle. **Viés de dependência de contexto: em juízes ou em árbitros?** In: *Democracia digital e integridade eleitoral*. Brasília: ABRADEP. [Book chapter](https://abradep.org/wp-content/uploads/2023/03/DEMOCRACIA-DIGITAL-E-INTEGRIDADE-ELEITORAL-2.pdf?utm_source=chatgpt.com)
+
+## Doctoral Research {.doctoral}
+
+**Wearing the Robe: Experimental Evidence on Judicial Elites, Cognitive Biases, and Institutional Constraints in Brazil**
+
+This research examines susceptibility to cognitive biases in judicial decision-making, investigating the role of expertise and institutional mechanisms through experimental evidence from judges and non-judges in Brazil.
+
+[Research materials — Open Science Framework](https://osf.io/bwvme/overview?utm_source=chatgpt.com)
+:::
+
+::: {.portrait .photo-research}
+![](images/IMG_0681.jpg){fig-alt="Marcelle Amaral"}
+:::
+::::

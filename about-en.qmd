@@ -1,0 +1,20 @@
+---
+pagetitle: "About"
+lang: en
+---
+
+:::: {.hero}
+::: {.page .bio}
+# About
+
+My academic and professional trajectory lies at the intersection of law, political science, and public policy. I hold master&#39;s degrees in Law and Economics and Political Science. I am completing my PhD in Political Science at the Federal University of Pernambuco (UFPE), Brazil. My academic training includes periods at the University of Hamburg, the University of Haifa, and Cornell University.
+
+My research focuses on institutions, judicial behavior, and decision-making. I am particularly interested in understanding how individual and institutional factors shape the decisions of public actors. Methodologically, my work emphasizes experimental research and research methods applied to the study of political and legal institutions.
+
+Alongside my academic activities, I work in applied research, public policy evaluation, and institutional development. My professional experience in public administration and consulting also informs my research and teaching. I am interested in applying methodological rigor to practical problems and contributing to the production of evidence that supports public decision-making.
+:::
+
+::: {.portrait .photo-about}
+![](images/Z_tela.png){fig-alt="Marcelle Amaral"}
+:::
+::::

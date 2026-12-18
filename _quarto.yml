@@ -1,0 +1,17 @@
+project:
+  type: website
+  resources:
+    - fonts/
+    - files/
+website:
+  title: Marcelle Amaral
+  search: false
+lang: pt-BR
+filters:
+  - menu.lua
+format:
+  html:
+    theme: none
+    css: styles.css
+    toc: false
+    anchor-sections: false

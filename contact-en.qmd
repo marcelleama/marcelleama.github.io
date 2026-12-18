@@ -1,0 +1,12 @@
+---
+pagetitle: "Contact"
+lang: en
+---
+
+::: {.page .contact}
+# Contact
+
+**Marcelle Amaral**
+
+{{< include _contacts.qmd >}}
+:::
