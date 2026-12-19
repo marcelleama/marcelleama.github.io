@@ -1,5 +1,6 @@
 ---
 pagetitle: "Pesquisa"
+description: "Áreas de interesse, publicações e pesquisa de doutorado de Marcelle Amaral sobre comportamento judicial, vieses cognitivos e instituições."
 lang: pt-BR
 ---
 

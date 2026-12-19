@@ -1,5 +1,6 @@
 ---
 pagetitle: "Contact"
+description: "Contact Marcelle Amaral by email and find her social media and academic profiles on Lattes, ORCID and Open Science Framework."
 lang: en
 ---
 

@@ -1,5 +1,6 @@
 ---
 pagetitle: "Media"
+description: "Interviews, debates and opinion pieces by Marcelle Amaral on elections, Brazilian politics and the judiciary."
 lang: en
 ---
 

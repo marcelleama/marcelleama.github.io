@@ -1,5 +1,6 @@
 ---
 pagetitle: "CV"
+description: "View or download Marcelle Amaral’s CV in Portuguese and access her academic profile on the Lattes Platform."
 lang: en
 ---
 

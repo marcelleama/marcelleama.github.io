@@ -1,5 +1,6 @@
 ---
 pagetitle: "Início"
+description: "Marcelle Amaral atua na interface entre Direito, Ciência Política e Políticas Públicas, com foco em pesquisa empírica e análise institucional."
 lang: pt-BR
 ---
 

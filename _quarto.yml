@@ -1,10 +1,13 @@
 project:
   type: website
+  post-render: _seo.js
   resources:
     - fonts/
     - files/
     - CNAME
+    - robots.txt
 website:
+  site-url: https://marcelleamaral.com
   title: Marcelle Amaral
   search: false
 lang: pt-BR

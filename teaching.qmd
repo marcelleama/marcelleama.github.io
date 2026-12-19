@@ -1,5 +1,6 @@
 ---
 pagetitle: "Ensino"
+description: "Disciplinas, orientações, cursos e oficinas de Marcelle Amaral sobre métodos de pesquisa, políticas públicas e instituições políticas e jurídicas."
 lang: pt-BR
 ---
 

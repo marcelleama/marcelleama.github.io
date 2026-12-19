@@ -1,5 +1,6 @@
 ---
 pagetitle: "Consulting"
+description: "Selected consulting projects by Marcelle Amaral in applied research, data analysis, public policy and institutional development."
 lang: en
 ---
 

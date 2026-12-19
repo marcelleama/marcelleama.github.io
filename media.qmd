@@ -1,5 +1,6 @@
 ---
 pagetitle: "Na mídia"
+description: "Entrevistas, debates e artigos de opinião de Marcelle Amaral sobre eleições, política brasileira e Poder Judiciário."
 lang: pt-BR
 ---
 

@@ -1,5 +1,6 @@
 ---
 pagetitle: "Consultoria"
+description: "Conheça os projetos de consultoria de Marcelle Amaral em pesquisa aplicada, análise de dados, políticas públicas e desenvolvimento institucional."
 lang: pt-BR
 ---
 

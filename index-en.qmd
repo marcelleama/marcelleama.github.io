@@ -1,5 +1,6 @@
 ---
 pagetitle: "Home"
+description: "Marcelle Amaral works at the intersection of law, political science and public policy, with a focus on empirical research and institutional analysis."
 lang: en
 ---
 

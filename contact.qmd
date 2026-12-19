@@ -1,5 +1,6 @@
 ---
 pagetitle: "Contato"
+description: "E-mail profissional, redes sociais e perfis acadêmicos de Marcelle Amaral no Lattes, ORCID e Open Science Framework."
 lang: pt-BR
 ---
 

@@ -1,5 +1,6 @@
 ---
 pagetitle: "CV"
+description: "Consulte ou baixe o currículo de Marcelle Amaral em português e acesse seu Currículo Lattes."
 lang: pt-BR
 ---
 

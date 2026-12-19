@@ -1,5 +1,6 @@
 ---
 pagetitle: "About"
+description: "Learn about Marcelle Amaral’s academic background and professional experience in research, public administration and consulting."
 lang: en
 ---
 

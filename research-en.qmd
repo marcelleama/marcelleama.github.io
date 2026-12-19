@@ -1,5 +1,6 @@
 ---
 pagetitle: "Research"
+description: "Explore Marcelle Amaral’s publications and doctoral research on judicial behavior, cognitive biases and institutional constraints."
 lang: en
 ---
 

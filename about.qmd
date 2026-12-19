@@ -1,5 +1,6 @@
 ---
 pagetitle: "Sobre"
+description: "Conheça a formação e a trajetória de Marcelle Amaral na pesquisa, na administração pública e na consultoria."
 lang: pt-BR
 ---
 
